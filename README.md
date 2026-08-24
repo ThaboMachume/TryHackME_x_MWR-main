@@ -1,10 +1,10 @@
 # 🛡️ TryHackMe × MWR CyberSec 
 
-![GitHub repo size](https://img.shields.io/github/repo-size/miSSkSambo/TryHackME_x_MWR?color=blue)
-![GitHub last commit](https://img.shields.io/github/last-commit/miSSkSambo/TryHackME_x_MWR?color=green)
-![GitHub stars](https://img.shields.io/github/stars/miSSkSambo/TryHackME_x_MWR?color=yellow)
-![GitHub forks](https://img.shields.io/github/forks/miSSkSambo/TryHackME_x_MWR?color=orange)
-![GitHub issues](https://img.shields.io/github/issues/miSSkSambo/TryHackME_x_MWR?color=red)
+![GitHub repo size](https://img.shields.io/github/repo-size/thabomachume/TryHackME_x_MWR?color=blue)
+![GitHub last commit](https://img.shields.io/github/last-commit/thabomachume/TryHackME_x_MWR?color=green)
+![GitHub stars](https://img.shields.io/github/stars/thabomachume/TryHackME_x_MWR?color=yellow)
+![GitHub forks](https://img.shields.io/github/forks/thabomachume/TryHackME_x_MWR?color=orange)
+![GitHub issues](https://img.shields.io/github/issues/thabomachume/TryHackME_x_MWR?color=red)
 
 ---
 
@@ -93,11 +93,6 @@ TryHackME_x_MWR/
 └── README.md
 ```
 
-##Certificate recieved
-
-<img width="1308" height="743" alt="mwr" src="https://github.com/user-attachments/assets/1e7212b2-21ff-4f7e-b598-4b5cc622461d" />
-
----
 
 ## 🚀 Why This Project Matters
 This repository reflects practical cybersecurity experience, not just theory.
@@ -106,7 +101,9 @@ This repository reflects practical cybersecurity experience, not just theory.
 
 
 ## 📬 Contact
-GitHub: https://github.com/miSSkSambo  
+# Hi, I'm Thabo Machume 👋
+
+**GitHub:** [@thabomachume](https://github.com/thabomachume)
 
 ---
 
